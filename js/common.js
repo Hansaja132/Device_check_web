@@ -53,6 +53,13 @@ document.addEventListener('DOMContentLoaded',()=>{
     try{localStorage.setItem('devicecheck-theme',light?'light':'dark')}catch(error){}
   });
 
+  /* ======================================================================
+     AD SCRIPTS — ADSTERRA
+     Provider : Adsterra (responsive banner, native banner, sidebar, direct link, popunder)
+     Markers  : Adsterra URLs use the bauval.org / abscloud.org / araplhn.org domains.
+     Note     : Search for "AD SCRIPT" to find every ad provider in the site.
+     Disable  : remove this block through the "END AD SCRIPTS" marker below.
+     ====================================================================== */
   const escapeAttribute=value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;');
   let adFrameSequence=0;
   const createAdFrame=({title,width,height,key,src,native=false})=>{
@@ -91,6 +98,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 
   const adAnchor=document.querySelector('main > .panel:not(.editorial)')||$('tools');
   if(adAnchor){
+    // AD SCRIPT: Adsterra responsive banner (728x90, 468x60 or 320x50).
     const banner=innerWidth>=760
       ?{width:728,height:90,key:'c1091456bcf49bc47c073104c5048281'}
       :innerWidth>=500
@@ -105,6 +113,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     }));
 
     const directLink=document.createElement('a');
+    // AD SCRIPT: Adsterra direct link (sponsored text link, opens in a new tab).
     directLink.className='ad-direct-link';
     directLink.href='https://araplhn.org/4/9dee8daae72858506920e0825f556c5d';
     directLink.target='_blank';
@@ -115,6 +124,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 
     const nativeAnchor=document.querySelector('.panel.editorial')||document.querySelector('.related');
     if(nativeAnchor){
+      // AD SCRIPT: Adsterra native banner (responsive 250px-high unit).
       const nativeZone=createZone('ad-zone-native','Sponsored');
       nativeZone.append(createAdFrame({
         title:'Sponsored content',
@@ -128,6 +138,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     }
 
     if(innerWidth>=1500){
+      // AD SCRIPT: Adsterra sidebar banner (160x600 or 160x300) on wide screens.
       const rail=innerHeight>=820
         ?{width:160,height:600,key:'5883ce89c3e01cbe43a87a652e562b'}
         :{width:160,height:300,key:'556cdd940e0ae7d0c4650c9940d19c3b'};
@@ -140,6 +151,7 @@ document.addEventListener('DOMContentLoaded',()=>{
       document.body.append(railZone);
     }
 
+    // AD SCRIPT: Adsterra popunder / social-bar scripts injected into the page body.
     ['https://abscloud.org/1/d1d87c8946abd9e7507d899db497a067','https://bauval.org/14/2cd804c04a8cf82d0cc6c7d77826fb10'].forEach(src=>{
       const script=document.createElement('script');
       script.dataset.cfasync='false';
@@ -147,4 +159,5 @@ document.addEventListener('DOMContentLoaded',()=>{
       document.body.append(script);
     });
   }
+  /* ===== END AD SCRIPTS — ADSTERRA ===== */
 });
