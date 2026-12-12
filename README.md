@@ -2,13 +2,14 @@
 
 ## Structure
 - `index.html`: homepage
-- `camera.html`, `microphone.html`, `speakers.html`, `headphones.html`, `keyboard.html`, `mouse.html`, `screen.html`, `internet.html`: individual tools
+- `camera.html`, `microphone.html`, `speakers.html`, `headphones.html`, `keyboard.html`, `mouse.html`, `screen.html`, `gamepad.html`, `touchscreen.html`, `internet.html`: individual tools
 - `privacy.html`: privacy information
 - `css/style.css`: shared styling
 - `js/common.js`: shared navigation/theme code
-- `js/camera.js`, `microphone.js`, `audio.js`, `keyboard.js`, `mouse.js`, `screen.js`, `internet.js`: separate tool modules. Speaker and headphone pages share `audio.js`.
+- `js/camera.js`, `microphone.js`, `audio.js`, `keyboard.js`, `mouse.js`, `screen.js`, `gamepad.js`, `touchscreen.js`, `internet.js`: separate tool modules. Speaker and headphone pages share `audio.js`.
 - `assets/favicon.png`: browser favicon
 - `assets/logo.png`: responsive header wordmark
+- `assets/devicecheck-og.png`: 1200x630 social sharing image
 - `site.webmanifest`: install and browser metadata
 - `robots.txt`, `sitemap.xml`: crawling helpers
 
@@ -42,5 +43,6 @@ Add your verified site to Google Search Console and submit `sitemap.xml`. Publis
 - Camera/microphone require browser permissions; HTTPS or localhost is recommended.
 - Most tests run in-browser. Network test downloads a 5 MB file from Cloudflare's speed endpoint. Endpoint availability / CORS support can change. The speed test measures download only, not upload or precise ping.
 - Keyboards can send browser-intercepted or OS-intercepted events; keyboard visuals approximate standard layouts, not exact custom PCBs.
+- Gamepad testing depends on the browser's Gamepad API and the controller mapping it exposes. Touchscreen tests use pointer/touch events and are visual checks, not hardware calibration.
 - Speaker/headphone output cannot be measured physically by browsers; user's hearing determines success.
 - Adsterra advertising is loaded on the homepage and device-tool pages. Responsive units are selected for the available viewport. Keep the privacy disclosure and any consent controls required for the site's audience up to date.

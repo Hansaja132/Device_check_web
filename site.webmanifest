@@ -1,7 +1,7 @@
 {
   "name": "DeviceCheck",
   "short_name": "DeviceCheck",
-  "description": "Free browser-based tools for testing cameras, microphones, audio, keyboards, mice, screens and internet connections.",
+  "description": "Free browser-based tools for testing cameras, microphones, audio, keyboards, mice, screens, gamepads, touchscreens and internet connections.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
