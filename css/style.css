@@ -1203,7 +1203,7 @@ footer {
     color: var(--accent-ink)
 }
 
-/* ---------- Ads ---------- */
+/* ---------- Ads (Adsterra ad zones; scripts injected in js/common.js) ---------- */
 
 .ad-zone {
     width: 100%;
