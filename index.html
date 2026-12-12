@@ -44,50 +44,153 @@
                     height="724"></a><button id="menuButton" class="menu-button" aria-expanded="false"
                 aria-controls="nav">Menu</button>
             <nav id="nav" aria-label="Main navigation"><a href="index.html" data-page="home">Home</a><a
-                    href="camera.html" data-page="camera">Webcam Test</a><a href="microphone.html"
-                    data-page="microphone">Microphone Test</a><a href="speakers.html" data-page="speakers">Speaker
-                    Test</a><a href="headphones.html" data-page="headphones">Headphone Test</a><a href="keyboard.html"
-                    data-page="keyboard">Keyboard Test</a><a href="mouse.html" data-page="mouse">Mouse Test</a><a
-                    href="screen.html" data-page="screen">Screen Test</a><a href="internet.html"
-                    data-page="internet">Internet Speed Test</a></nav><button id="themeButton" class="theme-button"
+                    href="camera.html" data-page="camera">Webcam</a><a href="microphone.html"
+                    data-page="microphone">Microphone</a><a href="speakers.html" data-page="speakers">Speakers</a><a
+                    href="headphones.html" data-page="headphones">Headphones</a><a href="keyboard.html"
+                    data-page="keyboard">Keyboard</a><a href="mouse.html" data-page="mouse">Mouse</a><a
+                    href="screen.html" data-page="screen">Screen</a><a href="internet.html" data-page="internet">Speed
+                    test</a></nav><button id="themeButton" class="theme-button"
                 aria-label="Toggle light and dark mode">◐</button>
         </div>
     </header>
     <main id="main" class="container">
-        <section class="hero"><span class="eyebrow">Private, browser-based utilities</span>
-            <h1>Test your devices online, free</h1>
-            <p>Check your webcam, microphone, audio, keyboard, mouse, screen and internet connection with simple tools.
-                No account required.</p><a class="button" href="#tools">Explore all tools</a>
+        <section class="hero">
+            <div class="hero-layout">
+                <div class="hero-copy">
+                    <span class="eyebrow">Private, browser-based utilities</span>
+                    <h1>Test your devices online, free</h1>
+                    <p>Check your webcam, microphone, audio, keyboard, mouse, screen and internet connection with simple
+                        tools. No account required.</p>
+                    <div class="hero-actions"><a class="button" href="#tools">Explore all tools</a><a
+                            class="button secondary" href="camera.html">Try the webcam test</a></div>
+                    <ul class="hero-trust">
+                        <li>No account required</li>
+                        <li>Tests run locally</li>
+                        <li>Works on mobile</li>
+                    </ul>
+                </div>
+                <aside class="bench" aria-hidden="true">
+                    <div class="bench-head">Test bench <span class="bench-badge">8 tools</span></div>
+                    <div class="bench-grid">
+                        <span class="bench-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14.5 4h-5L8 6H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-3l-1.5-2Z" />
+                                <circle cx="12" cy="13" r="3.5" />
+                            </svg>Webcam</span>
+                        <span class="bench-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="9" y="2.5" width="6" height="11" rx="3" />
+                                <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6" />
+                            </svg>Microphone</span>
+                        <span class="bench-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M11 5 6.5 9H3v6h3.5L11 19V5Z" />
+                                <path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 6a9 9 0 0 1 0 12" />
+                            </svg>Speakers</span>
+                        <span class="bench-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 14v-2a8 8 0 0 1 16 0v2" />
+                                <rect x="2.5" y="13.5" width="4.5" height="7" rx="2" />
+                                <rect x="17" y="13.5" width="4.5" height="7" rx="2" />
+                            </svg>Headphones</span>
+                        <span class="bench-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2.5" y="6" width="19" height="12" rx="2" />
+                                <path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M6 14h.01M18 14h.01M9.5 14h5" />
+                            </svg>Keyboard</span>
+                        <span class="bench-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="6.5" y="2.5" width="11" height="19" rx="5.5" />
+                                <path d="M12 7v4" />
+                            </svg>Mouse</span>
+                        <span class="bench-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2.5" y="4" width="19" height="13" rx="2" />
+                                <path d="M9 21h6M12 17v4" />
+                            </svg>Screen</span>
+                        <span class="bench-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2.5 8.5a15 15 0 0 1 19 0M5.5 12a10.5 10.5 0 0 1 13 0M8.5 15.5a6 6 0 0 1 7 0" />
+                                <circle cx="12" cy="19" r="1" />
+                            </svg>Network</span>
+                    </div>
+                    <p class="bench-foot">Runs locally in your browser</p>
+                </aside>
+            </div>
         </section>
         <section id="tools">
-            <h2>Choose a device to test</h2>
-            <div class="tool-grid"><a class="tool-card" href="camera.html"><span class="card-icon"
-                        aria-hidden="true">camera</span>
+            <div class="section-head">
+                <div><span class="eyebrow">8 free tools</span>
+                    <h2>Choose a device to test</h2>
+                </div>
+                <p class="muted">Each check opens in a dedicated page.</p>
+            </div>
+            <div class="tool-grid"><a class="tool-card" href="camera.html"><span class="card-icon" aria-hidden="true"><svg
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M14.5 4h-5L8 6H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-3l-1.5-2Z" />
+                            <circle cx="12" cy="13" r="3.5" />
+                        </svg></span>
                     <h3>Webcam Test</h3>
-                    <p>Check your camera preview, resolution and snapshots</p><span class="card-action">Open tool
-                        →</span>
-                </a><a class="tool-card" href="microphone.html"><span class="card-icon" aria-hidden="true">mic</span>
+                    <p>Check your camera preview, resolution and snapshots</p><span class="card-action">Open tool →</span>
+                </a><a class="tool-card" href="microphone.html"><span class="card-icon" aria-hidden="true"><svg
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="9" y="2.5" width="6" height="11" rx="3" />
+                            <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6" />
+                        </svg></span>
                     <h3>Microphone Test</h3>
                     <p>Check microphone input, levels and recordings</p><span class="card-action">Open tool →</span>
-                </a><a class="tool-card" href="speakers.html"><span class="card-icon" aria-hidden="true">volume-2</span>
+                </a><a class="tool-card" href="speakers.html"><span class="card-icon" aria-hidden="true"><svg
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M11 5 6.5 9H3v6h3.5L11 19V5Z" />
+                            <path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 6a9 9 0 0 1 0 12" />
+                        </svg></span>
                     <h3>Speaker Test</h3>
                     <p>Check left and right speaker audio channels</p><span class="card-action">Open tool →</span>
-                </a><a class="tool-card" href="headphones.html"><span class="card-icon"
-                        aria-hidden="true">headphones</span>
+                </a><a class="tool-card" href="headphones.html"><span class="card-icon" aria-hidden="true"><svg
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 14v-2a8 8 0 0 1 16 0v2" />
+                            <rect x="2.5" y="13.5" width="4.5" height="7" rx="2" />
+                            <rect x="17" y="13.5" width="4.5" height="7" rx="2" />
+                        </svg></span>
                     <h3>Headphone Test</h3>
                     <p>Check headphone stereo channels and balance</p><span class="card-action">Open tool →</span>
-                </a><a class="tool-card" href="keyboard.html"><span class="card-icon" aria-hidden="true">keyboard</span>
+                </a><a class="tool-card" href="keyboard.html"><span class="card-icon" aria-hidden="true"><svg
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2.5" y="6" width="19" height="12" rx="2" />
+                            <path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M6 14h.01M18 14h.01M9.5 14h5" />
+                        </svg></span>
                     <h3>Keyboard Test</h3>
                     <p>Test individual keys with multiple keyboard layouts</p><span class="card-action">Open tool
                         →</span>
-                </a><a class="tool-card" href="mouse.html"><span class="card-icon" aria-hidden="true">mouse</span>
+                </a><a class="tool-card" href="mouse.html"><span class="card-icon" aria-hidden="true"><svg
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="6.5" y="2.5" width="11" height="19" rx="5.5" />
+                            <path d="M12 7v4" />
+                        </svg></span>
                     <h3>Mouse Test</h3>
                     <p>Check mouse buttons, scrolling and movement</p><span class="card-action">Open tool →</span>
-                </a><a class="tool-card" href="screen.html"><span class="card-icon" aria-hidden="true">monitor</span>
+                </a><a class="tool-card" href="screen.html"><span class="card-icon" aria-hidden="true"><svg
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2.5" y="4" width="19" height="13" rx="2" />
+                            <path d="M9 21h6M12 17v4" />
+                        </svg></span>
                     <h3>Screen Test</h3>
                     <p>Inspect your display for stuck pixels and color issues</p><span class="card-action">Open tool
                         →</span>
-                </a><a class="tool-card" href="internet.html"><span class="card-icon" aria-hidden="true">wifi</span>
+                </a><a class="tool-card" href="internet.html"><span class="card-icon" aria-hidden="true"><svg
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M2.5 8.5a15 15 0 0 1 19 0M5.5 12a10.5 10.5 0 0 1 13 0M8.5 15.5a6 6 0 0 1 7 0" />
+                            <circle cx="12" cy="19" r="1" />
+                        </svg></span>
                     <h3>Internet Speed Test</h3>
                     <p>Estimate download speed and connection latency</p><span class="card-action">Open tool →</span>
                 </a></div>
